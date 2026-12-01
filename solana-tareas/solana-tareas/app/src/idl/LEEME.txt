@@ -1,0 +1,1 @@
+Pega aquí el IDL exportado desde Solana Playground (Build & Deploy → IDL → Export) como tareas.json.
