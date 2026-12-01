@@ -1,7 +1,7 @@
 # Tareas en Solana (Anchor + PDAs)
 
 **Ruta elegida:** proyecto propio, adaptado del template Registro-Ventas-Solana-PDA.
-**Autor:** _TU NOMBRE PARA EL CERTIFICADO_ — _correo usado en el registro_
+**Autor:** Jorge Bernardo Garcia Diaz — _ email: 21024309@es.uveg.edu.mx_
 
 ## Propósito
 Gestor de tareas on-chain con tres niveles: un `Perfil` guarda hasta 10 `Proyecto`s y cada proyecto hasta 10 `Tarea`s. Cada elemento es una cuenta PDA que se puede cerrar para recuperar la renta.
@@ -45,7 +45,7 @@ docs/                    MAPA, EVIDENCIAS, GESTION-AGIL
 5. **Cliente:** pega `client/client.ts` y pulsa Run; guarda los enlaces de Explorer.
 6. **IDL:** Build & Deploy → IDL → Export. Guárdalo en `app/src/idl/tareas.json`.
 
-**Program ID (Devnet):** `PEGA_AQUI_TU_PROGRAM_ID`
+**Program ID (Devnet):** `FQWkQXqna4teNZxYVttBGxHSZGBjF5T4pbdP1LHzok1G`
 
 ## Frontend
 ```bash
